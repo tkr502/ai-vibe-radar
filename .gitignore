@@ -10,6 +10,13 @@ credentials*
 *.conf
 secrets*
 
+# Agent / tooling artifacts (contain local paths — never publish)
+.claude/
+.claude-flow/
+*.jsonl
+.swarm/
+.hive-mind/
+
 # OS / editor
 .DS_Store
 Thumbs.db
