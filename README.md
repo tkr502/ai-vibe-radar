@@ -35,7 +35,7 @@ See [`reports/`](./reports/) — the newest dated file is today's radar.
 ## Index
 
 <!-- INDEX-START -->
-*The agent keeps this list up to date.*
+- [2026-05-31](reports/2026-05-31.md) — Security debt is the crisis (AI CVEs 6→15→35 in Q1); the unmet need is a trustworthy gate between prompt and production.
 <!-- INDEX-END -->
 
 ## Tools
