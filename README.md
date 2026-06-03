@@ -35,7 +35,7 @@ See [`reports/`](./reports/) — the newest dated file is today's radar.
 ## Index
 
 <!-- INDEX-START -->
-*The agent keeps this list up to date.*
+- [2026-06-03](reports/2026-06-03.md) — Demand shifts from "smartest model" to governing the agent: run ledgers, cost limits, repo memory, pre-deploy security.
 <!-- INDEX-END -->
 
 ## Tools
