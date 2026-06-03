@@ -20,8 +20,15 @@ Hacker News, Product Hunt, Indie Hackers, X/Twitter. Always cited.
 
 ## Tool backlog
 *(The agent appends spotted tool ideas here; the human curates.)*
-- _(empty — first run will populate)_
+- **agent-run-ledger** — auto-capture goal, files touched, commands run, approvals, and
+  rollback steps for an agent run; emit a single auditable markdown artifact. (2026-06-03)
+- **agent-cost-meter** — tiny self-hosted LLM proxy that attributes spend per task/route
+  and enforces a hard kill-limit on runaway retry loops. (2026-06-03)
+- **vibe-preflight** — pre-deploy gate scanning for hard-coded secrets, missing auth/
+  rate-limit, and unpinned dependencies in vibe-coded apps. (2026-06-03)
+- **repo-memory-pack** — portable file that hands an agent project rules, tests, and
+  prior decisions at session start so it stops rediscovering structure. (2026-06-03)
 
 ## State
 - Created: 2026-05-31
-- Last run: _(none yet)_
+- Last run: 2026-06-03
