@@ -35,7 +35,8 @@ See [`reports/`](./reports/) — the newest dated file is today's radar.
 ## Index
 
 <!-- INDEX-START -->
-*The agent keeps this list up to date.*
+- [2026-06-04](reports/2026-06-04.md) — The unmet need is a safety net between "works on my screen" and "live on the internet."
+- [2026-05-31](reports/2026-05-31.md) — Day 0: launch entry and method (no fabricated data).
 <!-- INDEX-END -->
 
 ## Tools
